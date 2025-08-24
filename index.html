@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jornal da Resistência — Movimento Negro no Brasil</title>
+  <meta name="description" content="Edição especial estilo jornal antigo sobre momentos, grupos e nomes do Movimento Negro no Brasil." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Libre+Baskerville:wght@400;700&family=IBM+Plex+Serif:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --ink:#1a1a1a;
+      --ink-soft:#2b2b2b;
+      --accent:#111;
+      --paper:#f2e8d8;
+      --paper-shadow:#e7dcc7;
+      --muted:#5b5348;
+      --link:#222;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; color:var(--ink); background:
+        radial-gradient(1200px 800px at 10% -10%, rgba(0,0,0,.06), transparent 45%),
+        radial-gradient(1000px 600px at 110% 110%, rgba(0,0,0,.05), transparent 40%),
+        linear-gradient(0deg, rgba(0,0,0,.04), rgba(0,0,0,.02)),
+        var(--paper);
+      font-family:'Libre Baskerville', Georgia, "Times New Roman", serif;
+      line-height:1.5;
+    }
+
+    .page{
+      max-width:1000px; margin:24px auto; padding:28px 24px; background:
+        repeating-linear-gradient(90deg, transparent 0 2px, rgba(0,0,0,.025) 2px 3px),
+        linear-gradient(var(--paper-shadow), var(--paper));
+      box-shadow:0 20px 40px rgba(0,0,0,.15), inset 0 0 0 1px rgba(0,0,0,.07);
+      border:1px solid rgba(0,0,0,.15);
+    }
+
+    header{margin-bottom:18px}
+    .topline{ text-align:center; font-variant:small-caps; letter-spacing:.18em; font-size:.9rem; color:var(--muted); }
+    .masthead{ margin:8px 0 4px; text-align:center; font-family:'Playfair Display', Georgia, serif; font-weight:900; letter-spacing:.03em; font-size:clamp(2.2rem, 6vw, 4.2rem); }
+    .subline{ text-align:center; color:var(--muted); font-size:.95rem }
+    .rule{ height:2px; background:var(--accent); margin:14px 0 10px }
+
+    .grid{ display:grid; gap:18px; grid-template-columns: 2fr 1fr; align-items:start; }
+    .col{ display:flex; flex-direction:column; gap:18px }
+
+    article{ background:rgba(255,255,255,.25); border:1px solid rgba(0,0,0,.15); padding:16px 16px 14px; position:relative; }
+    article .kicker{ font-variant:small-caps; letter-spacing:.12em; color:var(--muted); font-size:.85rem; margin-bottom:6px }
+    article h2{ font-family:'Playfair Display', serif; font-weight:900; line-height:1.2; margin:.1rem 0 .4rem; font-size:clamp(1.3rem, 2.8vw, 2rem) }
+    article p{ margin:.5rem 0 }
+    .byline{ font-style:italic; color:var(--muted); font-size:.9rem }
+
+    .lead{ grid-column:1 / -1; display:grid; grid-template-columns: 3fr 2fr; gap:18px; padding:0; border:none; background:transparent }
+    .lead .lead-box{ background:rgba(255,255,255,.35); border:1px solid rgba(0,0,0,.15); padding:18px }
+    .lead h1{ font-family:'Playfair Display', serif; font-size:clamp(1.8rem, 4.2vw, 3rem); line-height:1.15; margin:.25rem 0 .6rem; letter-spacing:.01em }
+    .lead .dek{ font-size:1.05rem; color:#222 }
+    .lead .pull{ font-family:'IBM Plex Serif', serif; font-weight:600; font-size:clamp(1rem, 2vw, 1.2rem); border-left:4px solid var(--accent); padding-left:12px; margin:8px 0; color:var(--ink-soft) }
+
+    .bullet{ list-style:"—  "; padding-left:1rem }
+
+    .timeline{ columns: 2 280px; column-gap:18px; font-size:.98rem }
+    .timeline h3{ font-family:'Playfair Display', serif; font-size:1.15rem; margin:.2rem 0 .4rem }
+    .timeline .year{ font-weight:700 }
+
+    .quote{ font-family:'IBM Plex Serif', serif; font-size:1.15rem; font-weight:600; line-height:1.45; border-top:2px solid var(--accent); border-bottom:2px solid var(--accent); padding:12px 0; margin:6px 0; text-align:center }
+
+    footer{ margin-top:22px; text-align:center; font-size:.9rem; color:var(--muted) }
+    footer a{ color:var(--link); text-decoration:underline dotted }
+
+    /* Nova seção de nomes históricos */
+    .profiles{ margin-top:30px; }
+    .profiles h2{ font-family:'Playfair Display', serif; font-size:1.8rem; margin-bottom:12px; border-bottom:2px solid var(--accent); padding-bottom:6px }
+    .profile-item{ display:flex; align-items:flex-start; gap:12px; padding:12px 0; border-bottom:2px solid var(--accent); }
+    .profile-item img{ width:80px; height:80px; object-fit:cover; border:1px solid #444; }
+    .profile-item p{ margin:0; font-size:.95rem }
+
+    @media (max-width: 920px){ .grid{ grid-template-columns:1fr } .lead{ grid-template-columns:1fr } }
+  </style>
+</head>
+<body>
+  <main class="page" role="main">
+    <header>
+      <div class="topline">Edição Especial • Impresso independente • Arquivo da Memória</div>
+      <div class="masthead">JORNAL DA RESISTÊNCIA</div>
+      <div class="subline">Movimento Negro no Brasil — nomes, grupos e fatos</div>
+      <div class="rule" aria-hidden="true"></div>
+    </header>
+
+    <section class="lead">
+      <div class="lead-box">
+        <div class="kicker">manchete</div>
+        <h1>Da Escravidão à Constituição: séculos de luta por liberdade e direitos</h1>
+        <p class="dek">Dos quilombos à universidade, a trajetória do povo negro no Brasil é marcada por resistência, organização coletiva e conquistas legais que transformaram a sociedade.</p>
+        <p class="pull">“Não é favor, é reparação.”</p>
+        <p class="byline">Redação Popular</p>
+      </div>
+      <aside class="lead-box">
+        <div class="kicker">destaques</div>
+        <ul class="bullet">
+          <li><strong>Quilombo dos Palmares</strong>: símbolo máximo de resistência (séc. XVII).</li>
+          <li><strong>Frente Negra Brasileira</strong>: primeiro grande movimento organizado (1931).</li>
+          <li><strong>MNU</strong>: Movimento Negro Unificado denuncia o racismo (1978).</li>
+          <li><strong>Lei 10.639</strong>: História e Cultura Afro-Brasileira na escola (2003).</li>
+          <li><strong>Cotas</strong>: ações afirmativas em universidades e concursos (séc. XXI).</li>
+        </ul>
+      </aside>
+    </section>
+
+    <div class="grid">
+      <div class="col">
+        <article>
+          <div class="kicker">reportagem</div>
+          <h2>Quilombo dos Palmares: Zumbi e Dandara, nomes que ecoam liberdade</h2>
+          <p>No coração da Serra da Barriga floresceu o maior <em>quilombo</em> do período colonial. Liderado por <strong>Zumbi</strong> e com a coragem de <strong>Dandara</strong>, Palmares resistiu por quase um século, abrigando milhares de pessoas e articulando uma sociedade própria. Sua memória inspira gerações a lutar por autonomia e dignidade.</p>
+        </article>
+
+        <article>
+          <div class="kicker">análise</div>
+          <h2>1888 e o dia seguinte: abolição sem reparação</h2>
+          <p>A assinatura da Lei Áurea pôs fim formal à escravidão, mas deixou a população negra sem terra, sem escola e sem proteção social. A ausência de políticas de integração perpetuou desigualdades que atravessaram o século XX.</p>
+        </article>
+
+        <article>
+          <div class="kicker">linha do tempo</div>
+          <h2>Resistência em marcha</h2>
+          <div class="timeline">
+            <p><span class="year">Séc. XVII</span> — <strong>Quilombo dos Palmares</strong> resiste ao regime escravista.</p>
+            <p><span class="year">1888</span> — <strong>Lei Áurea</strong> extingue a escravidão, sem garantir direitos básicos.</p>
+            <p><span class="year">1931</span> — <strong>Frente Negra Brasileira</strong> organiza politicamente a luta contra o racismo.</p>
+            <p><span class="year">1978</span> — Surge o <strong>Movimento Negro Unificado (MNU)</strong>, denunciando a violência racial e policial.</p>
+            <p><span class="year">1988</span> — <strong>Constituição</strong> reconhece o racismo como crime inafiançável e imprescritível.</p>
+            <p><span class="year">2003</span> — <strong>Lei 10.639</strong> torna obrigatório o ensino de História e Cultura Afro-Brasileira.</p>
+            <p><span class="year">2010+</span> — <strong>Políticas de cotas</strong> ampliam o acesso a universidades e ao serviço público.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article>
+          <div class="kicker">opinião</div>
+          <h2>Editorial</h2>
+          <p class="quote">Enquanto houver racismo, haverá jornal — para lembrar, denunciar e construir reparação.</p>
+          <p>A democracia só se completa quando a igualdade se torna prática: na escola, na rua, no trabalho e na política. O movimento negro ensinou — e segue ensinando — que direitos se conquistam organizando memória e ação.</p>
+        </article>
+      </div>
+    </div>
+
+    <section class="profiles">
+      <h2>Principais Nomes Históricos</h2>
+      <div class="profile-item">
+        <img src="zumbi.jpg" alt="Zumbi dos Palmares" />
+        <p><strong>Zumbi dos Palmares</strong> — Líder do maior quilombo da história do Brasil, símbolo da liberdade e da resistência contra a escravidão.</p>
+      </div>
+      <div class="profile-item">
+        <img src="dandara.jpg" alt="Dandara" />
+        <p><strong>Dandara dos Palmares</strong> — Guerreira quilombola, estrategista militar, fundamental na luta pela sobrevivência de Palmares.</p>
+      </div>
+      <div class="profile-item">
+        <img src="abdias.jpg" alt="Abdias do Nascimento" />
+        <p><strong>Abdias do Nascimento</strong> — Intelectual, artista e político, fundador do Teatro Experimental do Negro e articulador do MNU.</p>
+      </div>
+      <div class="profile-item">
+        <img src="carolina.jpg" alt="Carolina Maria de Jesus" />
+        <p><strong>Carolina Maria de Jesus</strong> — Escritora da obra <em>Quarto de Despejo</em>, deu voz à realidade das favelas e tornou-se símbolo literário da luta social.</p>
+      </div>
+    </section>
+
+    <footer>
+      © Jornal da Resistência • Edição de circulação livre • Feito para fins educativos.
+    </footer>
+  </main>
+</body>
+</html>

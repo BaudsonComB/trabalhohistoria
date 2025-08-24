@@ -1,0 +1,45 @@
+a<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Seu Nome</h1>
+    <p>Desenvolvedor Web | UI/UX | [Sua Especialidade]</p>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Uma breve descrição sobre você, suas habilidades e sua trajetória.</p>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projeto">
+      <h3>Nome do Projeto</h3>
+      <p>Descrição curta do projeto.</p>
+      <a href="https://github.com/seuusuario/seuprojeto" target="_blank">Ver no GitHub</a>
+    </div>
+    <!-- Adicione mais projetos aqui -->
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Email: seuemail@exemplo.com</p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/seulink" target="_blank">/seulink</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - Seu Nome</p>
+  </footer>
+</body>
+</html>
